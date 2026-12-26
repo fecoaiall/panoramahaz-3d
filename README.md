@@ -1,5 +1,7 @@
 # Panorámaház, 3D bejárás
 
-Forgatható és belülről bejárható koncepcióterv, telefonon és számítógépen is:
+Forgatható és belülről bejárható koncepcióterv, telefonon és számítógépen is.
 
-https://fecoaiall.github.io/panoramahaz-3d/
+- Legújabb terv, 8 × 11,45 m: https://fecoaiall.github.io/panoramahaz-3d/v6/
+- Első terv: https://fecoaiall.github.io/panoramahaz-3d/
+- Félnyeregtetős, 7 × 10 m: https://fecoaiall.github.io/panoramahaz-felnyereg-3d/
