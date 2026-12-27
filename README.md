@@ -1,8 +1,7 @@
-# Panorámaház, 3D bejárás
+# Panorámaház, tervek
 
-Forgatható és belülről bejárható koncepcióterv, telefonon és számítógépen is.
+Minden terv egy oldalon, menüvel: https://fecoaiall.github.io/panoramahaz-3d/
 
-- Legújabb terv, 8 × 11,45 m: https://fecoaiall.github.io/panoramahaz-3d/v6/
-- Tartószerkezet, forgatható szerkezeti modell: https://fecoaiall.github.io/panoramahaz-3d/szerkezet/
-- Első terv: https://fecoaiall.github.io/panoramahaz-3d/
-- Félnyeregtetős, 7 × 10 m: https://fecoaiall.github.io/panoramahaz-felnyereg-3d/
+Építészet, tartószerkezet, gépészet és villany, kiviteli részletek, gyártás, költségvetés-tervezet, ajánlatkérés, ütemterv.
+
+Koncepcióterv, kivitelezésre nem használható. Jogosult tervezők ellenőrzése és aláírása szükséges.
